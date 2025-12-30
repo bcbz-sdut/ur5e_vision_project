@@ -1,0 +1,24 @@
+planning_pipelines:
+  - ompl
+default_planning_pipeline: ompl  # 显式指定默认管道
+
+ompl:
+  planning_plugin: ompl_interface/OMPLPlanner
+  request_adapters: >-
+    default_planning_request_adapters/FixWorkspaceBounds
+    default_planning_request_adapters/FixStartStateBounds
+    default_planning_request_adapters/FixStartStateCollision
+    default_planning_request_adapters/FixStartStatePathConstraints
+    default_planning_request_adapters/AddTimeOptimalParameterization
+  start_state_max_bounds_error: 0.1
+
+ur_arm:
+  planner_configs:
+    - RRTConnectkConfigDefault
+    - PRMkConfigDefault
+  projection_evaluator: joints(shoulder_pan_joint,shoulder_lift_joint)
+  longest_valid_segment_fraction: 0.005
+
+RRTConnectkConfigDefault:
+  type: geometric::RRTConnect
+  range: 0.0

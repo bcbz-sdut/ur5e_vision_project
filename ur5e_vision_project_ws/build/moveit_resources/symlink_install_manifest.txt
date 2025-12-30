@@ -1,0 +1,15 @@
+/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/moveit_resources/share/ament_index/resource_index/package_run_dependencies/moveit_resources
+/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/moveit_resources/share/ament_index/resource_index/parent_prefix_path/moveit_resources
+/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/moveit_resources/share/moveit_resources/environment/ament_prefix_path.sh
+/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/moveit_resources/share/moveit_resources/environment/ament_prefix_path.dsv
+/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/moveit_resources/share/moveit_resources/environment/path.sh
+/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/moveit_resources/share/moveit_resources/environment/path.dsv
+/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/moveit_resources/share/moveit_resources/local_setup.bash
+/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/moveit_resources/share/moveit_resources/local_setup.sh
+/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/moveit_resources/share/moveit_resources/local_setup.zsh
+/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/moveit_resources/share/moveit_resources/local_setup.dsv
+/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/moveit_resources/share/moveit_resources/package.dsv
+/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/moveit_resources/share/ament_index/resource_index/packages/moveit_resources
+/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/moveit_resources/share/moveit_resources/cmake/moveit_resourcesConfig.cmake
+/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/moveit_resources/share/moveit_resources/cmake/moveit_resourcesConfig-version.cmake
+/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/moveit_resources/share/moveit_resources/package.xml

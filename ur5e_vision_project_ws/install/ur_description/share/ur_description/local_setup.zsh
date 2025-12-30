@@ -1,0 +1,1 @@
+/home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_description/ament_cmake_environment_hooks/local_setup.zsh

@@ -1,0 +1,246 @@
+[0.017s] Invoking command in '/home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/us/ur5e_vision_project/ur5e_vision_project_ws/src/Universal_Robots_ROS2_Description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description
+[0.142s] -- The C compiler identification is GNU 11.4.0
+[0.296s] -- The CXX compiler identification is GNU 11.4.0
+[0.372s] -- Detecting C compiler ABI info
+[0.433s] -- Detecting C compiler ABI info - done
+[0.438s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.439s] -- Detecting C compile features
+[0.439s] -- Detecting C compile features - done
+[0.442s] -- Detecting CXX compiler ABI info
+[0.511s] -- Detecting CXX compiler ABI info - done
+[0.517s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.517s] -- Detecting CXX compile features
+[0.517s] -- Detecting CXX compile features - done
+[0.525s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.628s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.680s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.720s] -- Found ament_cmake_pytest: 1.3.12 (/opt/ros/humble/share/ament_cmake_pytest/cmake)
+[1.275s] -- Configuring done
+[1.278s] -- Generating done
+[1.279s] -- Build files have been written to: /home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_description
+[1.281s] Invoked command in '/home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/us/ur5e_vision_project/ur5e_vision_project_ws/src/Universal_Robots_ROS2_Description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description
+[1.283s] Invoking command in '/home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_description -- -j20 -l20
+[1.305s] Invoked command in '/home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_description -- -j20 -l20
+[1.307s] Invoking command in '/home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_description
+[1.311s] -- Install configuration: ""
+[1.311s] -- Execute custom install script
+[1.312s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/initial_positions.yaml
+[1.318s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur10/default_kinematics.yaml
+[1.323s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur10/joint_limits.yaml
+[1.329s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur10/physical_parameters.yaml
+[1.334s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur10/visual_parameters.yaml
+[1.340s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur10e/default_kinematics.yaml
+[1.345s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur10e/joint_limits.yaml
+[1.351s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur10e/physical_parameters.yaml
+[1.357s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur10e/visual_parameters.yaml
+[1.362s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur12e/default_kinematics.yaml
+[1.367s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur12e/joint_limits.yaml
+[1.373s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur12e/physical_parameters.yaml
+[1.378s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur12e/visual_parameters.yaml
+[1.384s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur15/default_kinematics.yaml
+[1.389s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur15/joint_limits.yaml
+[1.394s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur15/physical_parameters.yaml
+[1.399s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur15/visual_parameters.yaml
+[1.405s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur16e/default_kinematics.yaml
+[1.410s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur16e/joint_limits.yaml
+[1.416s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur16e/physical_parameters.yaml
+[1.422s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur16e/visual_parameters.yaml
+[1.428s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur18/default_kinematics.yaml
+[1.433s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur18/joint_limits.yaml
+[1.438s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur18/physical_parameters.yaml
+[1.444s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur18/visual_parameters.yaml
+[1.450s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur20/default_kinematics.yaml
+[1.456s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur20/joint_limits.yaml
+[1.461s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur20/physical_parameters.yaml
+[1.468s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur20/visual_parameters.yaml
+[1.474s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur3/default_kinematics.yaml
+[1.479s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur3/joint_limits.yaml
+[1.484s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur3/physical_parameters.yaml
+[1.490s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur3/visual_parameters.yaml
+[1.495s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur30/default_kinematics.yaml
+[1.502s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur30/joint_limits.yaml
+[1.509s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur30/physical_parameters.yaml
+[1.514s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur30/visual_parameters.yaml
+[1.520s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur3e/default_kinematics.yaml
+[1.525s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur3e/joint_limits.yaml
+[1.531s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur3e/physical_parameters.yaml
+[1.538s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur3e/visual_parameters.yaml
+[1.543s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur5/default_kinematics.yaml
+[1.549s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur5/joint_limits.yaml
+[1.555s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur5/physical_parameters.yaml
+[1.561s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur5/visual_parameters.yaml
+[1.566s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur5e/default_kinematics.yaml
+[1.572s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur5e/joint_limits.yaml
+[1.578s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur5e/physical_parameters.yaml
+[1.583s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur5e/visual_parameters.yaml
+[1.590s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur7e/default_kinematics.yaml
+[1.595s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur7e/joint_limits.yaml
+[1.601s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur7e/physical_parameters.yaml
+[1.616s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur7e/visual_parameters.yaml
+[1.619s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur8long/default_kinematics.yaml
+[1.624s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur8long/joint_limits.yaml
+[1.629s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur8long/physical_parameters.yaml
+[1.634s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/config/ur8long/visual_parameters.yaml
+[1.640s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/launch/view_ur.launch.py
+[1.646s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10/collision/base.stl
+[1.652s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10/collision/forearm.stl
+[1.657s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10/collision/shoulder.stl
+[1.663s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10/collision/upperarm.stl
+[1.669s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10/collision/wrist1.stl
+[1.674s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10/collision/wrist2.stl
+[1.681s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10/collision/wrist3.stl
+[1.687s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10/visual/base.dae
+[1.693s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10/visual/forearm.dae
+[1.700s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10/visual/shoulder.dae
+[1.705s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10/visual/upperarm.dae
+[1.712s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10/visual/wrist1.dae
+[1.718s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10/visual/wrist2.dae
+[1.724s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10/visual/wrist3.dae
+[1.731s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/base.stl
+[1.736s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/forearm.stl
+[1.742s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/shoulder.stl
+[1.747s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/upperarm.stl
+[1.753s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/wrist1.stl
+[1.759s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/wrist2.stl
+[1.764s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/wrist3.stl
+[1.770s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/base.dae
+[1.775s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/forearm.dae
+[1.781s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/shoulder.dae
+[1.787s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/upperarm.dae
+[1.793s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/wrist1.dae
+[1.798s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/wrist2.dae
+[1.805s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/wrist3.dae
+[1.811s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur15/LICENSE.txt
+[1.817s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur15/collision/base.stl
+[1.823s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur15/collision/forearm.stl
+[1.828s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur15/collision/shoulder.stl
+[1.834s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur15/collision/upperarm.stl
+[1.840s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur15/collision/wrist1.stl
+[1.846s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur15/collision/wrist2.stl
+[1.851s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur15/collision/wrist3.stl
+[1.857s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur15/visual/UR15_DIFF_8bit_2K.jpg
+[1.863s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur15/visual/base.dae
+[1.869s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur15/visual/forearm.dae
+[1.874s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur15/visual/shoulder.dae
+[1.880s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur15/visual/upperarm.dae
+[1.886s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur15/visual/wrist1.dae
+[1.892s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur15/visual/wrist2.dae
+[1.898s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur15/visual/wrist3.dae
+[1.904s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur16e/collision/forearm.stl
+[1.910s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur16e/collision/upperarm.stl
+[1.916s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur16e/visual/forearm.dae
+[1.922s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur16e/visual/upperarm.dae
+[1.927s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur18/LICENSE.txt
+[1.933s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur18/collision/forearm.stl
+[1.938s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur18/collision/upperarm.stl
+[1.945s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur18/visual/UR18_DIFF_8bit_2K.jpg
+[1.950s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur18/visual/forearm.dae
+[1.956s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur18/visual/upperarm.dae
+[1.962s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur20/LICENSE.txt
+[1.967s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur20/collision/base.stl
+[1.973s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur20/collision/forearm.stl
+[1.979s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur20/collision/shoulder.stl
+[1.984s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur20/collision/upperarm.stl
+[1.990s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur20/collision/wrist1.stl
+[1.995s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur20/collision/wrist2.stl
+[2.001s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur20/collision/wrist3.stl
+[2.007s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur20/visual/UR20_DIFF_8bit_2K.png
+[2.012s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur20/visual/base.dae
+[2.018s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur20/visual/forearm.dae
+[2.024s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur20/visual/shoulder.dae
+[2.030s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur20/visual/upperarm.dae
+[2.035s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur20/visual/wrist1.dae
+[2.041s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur20/visual/wrist2.dae
+[2.047s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur20/visual/wrist3.dae
+[2.052s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3/collision/base.stl
+[2.058s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3/collision/forearm.stl
+[2.063s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3/collision/shoulder.stl
+[2.068s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3/collision/upperarm.stl
+[2.073s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3/collision/wrist1.stl
+[2.079s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3/collision/wrist2.stl
+[2.084s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3/collision/wrist3.stl
+[2.090s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3/visual/base.dae
+[2.095s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3/visual/forearm.dae
+[2.100s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3/visual/shoulder.dae
+[2.106s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3/visual/upperarm.dae
+[2.113s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3/visual/wrist1.dae
+[2.118s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3/visual/wrist2.dae
+[2.124s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3/visual/wrist3.dae
+[2.129s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur30/LICENSE.txt
+[2.135s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur30/collision/forearm.stl
+[2.140s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur30/collision/upperarm.stl
+[2.146s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur30/visual/UR30_DIFF_8bit_2K.png
+[2.151s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur30/visual/forearm.dae
+[2.156s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur30/visual/upperarm.dae
+[2.162s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/base.stl
+[2.167s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/forearm.stl
+[2.172s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/shoulder.stl
+[2.177s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/upperarm.stl
+[2.183s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/wrist1.stl
+[2.189s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/wrist2.stl
+[2.195s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/wrist3.stl
+[2.201s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/base.dae
+[2.207s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/forearm.dae
+[2.213s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/shoulder.dae
+[2.219s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/upperarm.dae
+[2.224s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/wrist1.dae
+[2.230s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/wrist2.dae
+[2.235s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/wrist3.dae
+[2.241s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5/collision/base.stl
+[2.246s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5/collision/forearm.stl
+[2.251s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5/collision/shoulder.stl
+[2.257s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5/collision/upperarm.stl
+[2.262s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5/collision/wrist1.stl
+[2.267s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5/collision/wrist2.stl
+[2.273s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5/collision/wrist3.stl
+[2.278s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5/visual/base.dae
+[2.283s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5/visual/forearm.dae
+[2.288s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5/visual/shoulder.dae
+[2.293s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5/visual/upperarm.dae
+[2.298s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5/visual/wrist1.dae
+[2.304s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5/visual/wrist2.dae
+[2.310s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5/visual/wrist3.dae
+[2.315s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/base.stl
+[2.321s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/forearm.stl
+[2.326s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/shoulder.stl
+[2.332s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/upperarm.stl
+[2.337s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/wrist1.stl
+[2.343s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/wrist2.stl
+[2.348s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/wrist3.stl
+[2.354s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/base.dae
+[2.359s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/forearm.dae
+[2.365s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/shoulder.dae
+[2.371s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/upperarm.dae
+[2.376s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/wrist1.dae
+[2.381s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/wrist2.dae
+[2.387s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/wrist3.dae
+[2.392s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur8long/LICENSE.txt
+[2.397s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur8long/collision/forearm.stl
+[2.402s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur8long/collision/upperarm.stl
+[2.408s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur8long/visual/UR8Long_DIFF_8bit_2K.jpg
+[2.414s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur8long/visual/forearm.dae
+[2.419s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/meshes/ur8long/visual/upperarm.dae
+[2.425s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/rviz/view_robot.rviz
+[2.430s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/urdf/inc/ur_common.xacro
+[2.435s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/urdf/inc/ur_transmissions.xacro
+[2.440s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/urdf/ur.ros2_control.xacro
+[2.446s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/urdf/ur.urdf.xacro
+[2.452s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/urdf/ur_macro.xacro
+[2.458s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/test/test_ur_urdf_xacro.py
+[2.463s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/test/test_view_ur_launch.py
+[2.469s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ament_index/resource_index/package_run_dependencies/ur_description
+[2.474s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ament_index/resource_index/parent_prefix_path/ur_description
+[2.480s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/environment/ament_prefix_path.sh
+[2.486s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/environment/ament_prefix_path.dsv
+[2.492s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/environment/path.sh
+[2.498s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/environment/path.dsv
+[2.505s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/local_setup.bash
+[2.511s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/local_setup.sh
+[2.517s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/local_setup.zsh
+[2.523s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/local_setup.dsv
+[2.529s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/package.dsv
+[2.536s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ament_index/resource_index/packages/ur_description
+[2.543s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/cmake/ur_descriptionConfig.cmake
+[2.548s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/cmake/ur_descriptionConfig-version.cmake
+[2.555s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description/share/ur_description/package.xml
+[2.563s] Invoked command in '/home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_description

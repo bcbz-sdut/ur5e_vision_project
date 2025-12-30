@@ -1,0 +1,30 @@
+moveit_controller_manager: moveit_simple_controller_manager/MoveItSimpleControllerManager
+
+moveit_simple_controller_manager:
+  controller_names:
+    - joint_trajectory_controller
+    - gripper_controller
+
+  joint_trajectory_controller:
+    type: FollowJointTrajectory
+    # 修改这里：Gazebo 的控制器 Action 通常直接就是 follow_joint_trajectory
+    # 或者尝试将其设为空字符串 ""，如果它报找不到 Action 的话
+    action_ns: follow_joint_trajectory
+    default: True
+    joints:
+      - shoulder_pan_joint
+      - shoulder_lift_joint
+      - elbow_joint
+      - wrist_1_joint
+      - wrist_2_joint
+      - wrist_3_joint
+
+  gripper_controller:
+    # 注意：如果你的 Gazebo 夹爪控制器是 FollowJointTrajectory 类型，这里要改 type
+    # 如果是专门的 GripperCommand 控制器，则保持不变
+    type: GripperCommand 
+    action_ns: gripper_action
+    default: True
+    joints:
+      - panda_finger_joint1
+      - panda_finger_joint2

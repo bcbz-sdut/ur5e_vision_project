@@ -1,0 +1,1 @@
+/home/us/ur5e_vision_project/ur5e_vision_project_ws/build/moveit_resources_panda_description/ament_cmake_environment_hooks/local_setup.bash

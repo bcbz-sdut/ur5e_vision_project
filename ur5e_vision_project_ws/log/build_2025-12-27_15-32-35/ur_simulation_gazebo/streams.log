@@ -1,0 +1,53 @@
+[0.029s] Invoking command in '/home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_simulation_gazebo': AMENT_PREFIX_PATH=/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description:/opt/ros/humble /usr/bin/cmake /home/us/ur5e_vision_project/ur5e_vision_project_ws/src/ur_simulation_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo
+[0.093s] -- The C compiler identification is GNU 11.4.0
+[0.258s] -- The CXX compiler identification is GNU 11.4.0
+[0.341s] -- Detecting C compiler ABI info
+[0.400s] -- Detecting C compiler ABI info - done
+[0.404s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.404s] -- Detecting C compile features
+[0.404s] -- Detecting C compile features - done
+[0.406s] -- Detecting CXX compiler ABI info
+[0.468s] -- Detecting CXX compiler ABI info - done
+[0.472s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.472s] -- Detecting CXX compile features
+[0.473s] -- Detecting CXX compile features - done
+[0.474s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.569s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.609s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.643s] -- Found launch_testing_ament_cmake: 1.0.13 (/opt/ros/humble/share/launch_testing_ament_cmake/cmake)
+[0.646s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.702s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[0.843s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[0.843s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.843s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.843s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[0.857s] -- Found PythonExtra: .so  
+[0.859s] -- Found ament_cmake_pytest: 1.3.12 (/opt/ros/humble/share/ament_cmake_pytest/cmake)
+[0.902s] -- Configuring done
+[0.905s] -- Generating done
+[0.906s] -- Build files have been written to: /home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_simulation_gazebo
+[0.910s] Invoked command in '/home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_simulation_gazebo' returned '0': AMENT_PREFIX_PATH=/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description:/opt/ros/humble /usr/bin/cmake /home/us/ur5e_vision_project/ur5e_vision_project_ws/src/ur_simulation_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo
+[0.911s] Invoking command in '/home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_simulation_gazebo': AMENT_PREFIX_PATH=/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description:/opt/ros/humble /usr/bin/cmake --build /home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_simulation_gazebo -- -j20 -l20
+[0.936s] Invoked command in '/home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_simulation_gazebo' returned '0': AMENT_PREFIX_PATH=/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description:/opt/ros/humble /usr/bin/cmake --build /home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_simulation_gazebo -- -j20 -l20
+[0.938s] Invoking command in '/home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_simulation_gazebo': AMENT_PREFIX_PATH=/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description:/opt/ros/humble /usr/bin/cmake --install /home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_simulation_gazebo
+[0.942s] -- Install configuration: ""
+[0.942s] -- Execute custom install script
+[0.943s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/config/ur_controllers.yaml
+[0.949s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/launch/ur_sim_control.launch.py
+[0.954s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/launch/ur_sim_moveit.launch.py
+[0.961s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo/share/ament_index/resource_index/package_run_dependencies/ur_simulation_gazebo
+[0.967s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo/share/ament_index/resource_index/parent_prefix_path/ur_simulation_gazebo
+[0.973s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/environment/ament_prefix_path.sh
+[0.979s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/environment/ament_prefix_path.dsv
+[0.985s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/environment/path.sh
+[0.990s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/environment/path.dsv
+[0.996s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/local_setup.bash
+[1.002s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/local_setup.sh
+[1.008s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/local_setup.zsh
+[1.014s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/local_setup.dsv
+[1.020s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/package.dsv
+[1.026s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo/share/ament_index/resource_index/packages/ur_simulation_gazebo
+[1.032s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/cmake/ur_simulation_gazeboConfig.cmake
+[1.038s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/cmake/ur_simulation_gazeboConfig-version.cmake
+[1.045s] -- Symlinking: /home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/package.xml
+[1.052s] Invoked command in '/home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_simulation_gazebo' returned '0': AMENT_PREFIX_PATH=/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/us/ur5e_vision_project/ur5e_vision_project_ws/install/ur_description:/opt/ros/humble /usr/bin/cmake --install /home/us/ur5e_vision_project/ur5e_vision_project_ws/build/ur_simulation_gazebo
